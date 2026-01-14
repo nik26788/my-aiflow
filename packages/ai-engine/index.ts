@@ -1,3 +1,3 @@
 function hello() {
-    console.log('Hello wangxu')
+    // console.log('Hello wangxu')
 }
